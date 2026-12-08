@@ -1,0 +1,1945 @@
+{
+  "version": 1,
+  "author": "Uri Shaked",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-dip-switch-8",
+      "id": "sw1",
+      "top": -176.5,
+      "left": -94.5,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-clock-generator",
+      "id": "clock1",
+      "top": -355.2,
+      "left": -115.2,
+      "attrs": {
+        "frequency": "10000"
+      }
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "pwr2",
+      "top": -76.8,
+      "left": 2125.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr1",
+      "top": -229.64,
+      "left": -115.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg1",
+      "top": -183.24,
+      "left": 2112.2799999999997,
+      "attrs": {
+        "common": "cathode"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw2",
+      "top": -370,
+      "left": -35.3,
+      "attrs": {
+        "value": "1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -349,
+      "left": 19.2,
+      "attrs": {
+        "color": "grey",
+        "label": "Step",
+        "bounce": "0",
+        "key": "s"
+      }
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr3",
+      "top": -373.64,
+      "left": 105.6,
+      "attrs": {}
+    },
+    {
+      "type": "board-tt-block-input",
+      "id": "ttin",
+      "top": -228.13,
+      "left": 4.8,
+      "attrs": {
+        "verilogRole": "input"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": -301,
+      "left": -134.4,
+      "attrs": {
+        "color": "grey",
+        "label": "RESET",
+        "bounce": "0",
+        "key": "r"
+      }
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "gnd1",
+      "top": -259.2,
+      "left": -163.8,
+      "attrs": {}
+    },
+    {
+      "type": "board-tt-block-output",
+      "id": "ttout",
+      "top": -208.93,
+      "left": 1920,
+      "attrs": {
+        "verilogRole": "output"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -293.65,
+      "left": -211.2,
+      "attrs": {
+        "value": "1000"
+      }
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr5",
+      "top": -325.64,
+      "left": -230.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "op0_n",
+      "top": -405,
+      "left": 192,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "op1_n",
+      "top": -337,
+      "left": 192,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "b_eff0",
+      "top": -269,
+      "left": 192,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "prop0",
+      "top": -405,
+      "left": 320,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gen0",
+      "top": -337,
+      "left": 320,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "sum0",
+      "top": -405,
+      "left": 448,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "carry_prop0",
+      "top": -337,
+      "left": 448,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "carry0",
+      "top": -405,
+      "left": 576,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "prop_n0",
+      "top": -269,
+      "left": 448,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "logic_and0",
+      "top": -201,
+      "left": 448,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "logic_xor0",
+      "top": -337,
+      "left": 576,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "logic0",
+      "top": -405,
+      "left": 704,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "arith_sel0",
+      "top": -269,
+      "left": 576,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "logic_sel0",
+      "top": -405,
+      "left": 832,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "result0",
+      "top": -405,
+      "left": 960,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "b_eff1",
+      "top": -201,
+      "left": 192,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "prop1",
+      "top": -269,
+      "left": 320,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gen1",
+      "top": -201,
+      "left": 320,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "sum1",
+      "top": -337,
+      "left": 704,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "carry_prop1",
+      "top": -269,
+      "left": 704,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "carry1",
+      "top": -337,
+      "left": 832,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "prop_n1",
+      "top": -133,
+      "left": 448,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "logic_and1",
+      "top": -65,
+      "left": 448,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "logic_xor1",
+      "top": -201,
+      "left": 576,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "logic1",
+      "top": -201,
+      "left": 704,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "arith_sel1",
+      "top": -269,
+      "left": 832,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "logic_sel1",
+      "top": -201,
+      "left": 832,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "result1",
+      "top": -337,
+      "left": 960,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "b_eff2",
+      "top": -133,
+      "left": 192,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "prop2",
+      "top": -133,
+      "left": 320,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gen2",
+      "top": -65,
+      "left": 320,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "sum2",
+      "top": -269,
+      "left": 960,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "carry_prop2",
+      "top": -201,
+      "left": 960,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "carry2",
+      "top": -405,
+      "left": 1088,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "prop_n2",
+      "top": 3,
+      "left": 448,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "logic_and2",
+      "top": 71,
+      "left": 448,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "logic_xor2",
+      "top": -133,
+      "left": 576,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "logic2",
+      "top": -133,
+      "left": 704,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "arith_sel2",
+      "top": -337,
+      "left": 1088,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "logic_sel2",
+      "top": -133,
+      "left": 832,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "result2",
+      "top": -405,
+      "left": 1216,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "carry_or_borrow",
+      "top": -337,
+      "left": 1216,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "flag",
+      "top": -405,
+      "left": 1344,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "r0_n",
+      "top": -269,
+      "left": 1088,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "r1_n",
+      "top": -201,
+      "left": 1088,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "r2_n",
+      "top": -337,
+      "left": 1344,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "neq20",
+      "top": -269,
+      "left": 1344,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "eq20",
+      "top": -405,
+      "left": 1472,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "seg_a",
+      "top": -405,
+      "left": 1600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "neq10",
+      "top": -133,
+      "left": 1088,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "eq10",
+      "top": -269,
+      "left": 1216,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "seg_b",
+      "top": -337,
+      "left": 1472,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "c_part",
+      "top": -201,
+      "left": 1344,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "seg_c",
+      "top": -269,
+      "left": 1472,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "r1_r0",
+      "top": -65,
+      "left": 1088,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "is_seven",
+      "top": -133,
+      "left": 1344,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "not_seven",
+      "top": -201,
+      "left": 1472,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "seg_d",
+      "top": -405,
+      "left": 1728,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "e_part",
+      "top": -133,
+      "left": 1472,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "seg_e",
+      "top": -337,
+      "left": 1600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "f0",
+      "top": -201,
+      "left": 1216,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "not_r1_r0",
+      "top": -133,
+      "left": 1216,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "f1",
+      "top": -65,
+      "left": 1344,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "seg_f",
+      "top": -65,
+      "left": 1472,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "g_part",
+      "top": 3,
+      "left": 1344,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "seg_g",
+      "top": -269,
+      "left": 1600,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "title",
+      "top": -555,
+      "left": 16,
+      "attrs": {
+        "text": "3-bit ALU calculator | Seven-segment output"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "input_label",
+      "top": -465,
+      "left": -144,
+      "attrs": {
+        "text": "SW 1–3: A (LSB first) · SW 4–6: B (LSB first)"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "mode_label",
+      "top": -430,
+      "left": -144,
+      "attrs": {
+        "text": "SW 7: M0 · SW 8: M1"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "logic_label",
+      "top": -505,
+      "left": 720,
+      "attrs": {
+        "text": "ADD / SUB / AND / XOR"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "out_label",
+      "top": -285,
+      "left": 1920,
+      "attrs": {
+        "text": "Result 0–7 · DP = carry / borrow"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "pwr1:VCC",
+      "sw1:8a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:7a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:6a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:5a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:4a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:1a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:2a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:3a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ttout:EXTOUT0",
+      "sevseg1:A",
+      "green",
+      [
+        "h21.01",
+        "v-28.8",
+        "h96"
+      ]
+    ],
+    [
+      "ttout:EXTOUT1",
+      "sevseg1:B",
+      "green",
+      [
+        "h11.41",
+        "v-48",
+        "h122.99",
+        "v41.34"
+      ]
+    ],
+    [
+      "ttout:EXTOUT2",
+      "sevseg1:C",
+      "green",
+      [
+        "h30.61",
+        "v-38.4",
+        "h115.2",
+        "v105.6",
+        "h-28.8"
+      ]
+    ],
+    [
+      "ttout:EXTOUT3",
+      "sevseg1:D",
+      "green",
+      [
+        "h57.6",
+        "v57.6",
+        "h48"
+      ]
+    ],
+    [
+      "sevseg1:E",
+      "ttout:EXTOUT4",
+      "green",
+      [
+        "v9.6",
+        "h-48",
+        "v-38.4"
+      ]
+    ],
+    [
+      "ttout:EXTOUT5",
+      "sevseg1:F",
+      "green",
+      [
+        "h69.01",
+        "v-57.6",
+        "h28.8"
+      ]
+    ],
+    [
+      "ttout:EXTOUT6",
+      "sevseg1:G",
+      "green",
+      [
+        "h78.61",
+        "v-57.6"
+      ]
+    ],
+    [
+      "ttout:EXTOUT7",
+      "sevseg1:DP",
+      "green",
+      [
+        "v28.8",
+        "h136.21"
+      ]
+    ],
+    [
+      "pwr2:GND",
+      "sevseg1:COM.1",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw2:1",
+      "clock1:CLK",
+      "blue",
+      [
+        "h-19.2",
+        "v-57.6"
+      ]
+    ],
+    [
+      "sw1:1b",
+      "ttin:EXTIN0",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:2b",
+      "ttin:EXTIN1",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:EXTIN2",
+      "sw1:3b",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:EXTIN3",
+      "sw1:4b",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:5b",
+      "ttin:EXTIN4",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:EXTIN5",
+      "sw1:6b",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:7b",
+      "ttin:EXTIN6",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:8b",
+      "ttin:EXTIN7",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw2:2",
+      "ttin:EXTCLK",
+      "blue",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "btn1:1.l",
+      "sw2:3",
+      "blue",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "pwr3:VCC",
+      "btn1:2.r",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "btn2:2.l",
+      "gnd1:GND",
+      "black",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:EXTRST_N",
+      "btn2:1.r",
+      "orange",
+      [
+        "h-38.4",
+        "v-96"
+      ]
+    ],
+    [
+      "btn2:1.l",
+      "r2:2",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "pwr5:VCC",
+      "r2:1",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ttin:IN6",
+      "op0_n:IN",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN7",
+      "op1_n:IN",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN3",
+      "b_eff0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN6",
+      "b_eff0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN0",
+      "prop0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "b_eff0:OUT",
+      "prop0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN0",
+      "gen0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "b_eff0:OUT",
+      "gen0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "prop0:OUT",
+      "sum0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN6",
+      "sum0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "prop0:OUT",
+      "carry_prop0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN6",
+      "carry_prop0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gen0:OUT",
+      "carry0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "carry_prop0:OUT",
+      "carry0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "prop0:OUT",
+      "prop_n0:IN",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gen0:OUT",
+      "logic_and0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "op0_n:OUT",
+      "logic_and0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "prop_n0:OUT",
+      "logic_xor0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN6",
+      "logic_xor0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "logic_and0:OUT",
+      "logic0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "logic_xor0:OUT",
+      "logic0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sum0:OUT",
+      "arith_sel0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "op1_n:OUT",
+      "arith_sel0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "logic0:OUT",
+      "logic_sel0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN7",
+      "logic_sel0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "arith_sel0:OUT",
+      "result0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "logic_sel0:OUT",
+      "result0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN4",
+      "b_eff1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN6",
+      "b_eff1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN1",
+      "prop1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "b_eff1:OUT",
+      "prop1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN1",
+      "gen1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "b_eff1:OUT",
+      "gen1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "prop1:OUT",
+      "sum1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "carry0:OUT",
+      "sum1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "prop1:OUT",
+      "carry_prop1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "carry0:OUT",
+      "carry_prop1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gen1:OUT",
+      "carry1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "carry_prop1:OUT",
+      "carry1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "prop1:OUT",
+      "prop_n1:IN",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gen1:OUT",
+      "logic_and1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "op0_n:OUT",
+      "logic_and1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "prop_n1:OUT",
+      "logic_xor1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN6",
+      "logic_xor1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "logic_and1:OUT",
+      "logic1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "logic_xor1:OUT",
+      "logic1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sum1:OUT",
+      "arith_sel1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "op1_n:OUT",
+      "arith_sel1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "logic1:OUT",
+      "logic_sel1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN7",
+      "logic_sel1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "arith_sel1:OUT",
+      "result1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "logic_sel1:OUT",
+      "result1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN5",
+      "b_eff2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN6",
+      "b_eff2:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN2",
+      "prop2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "b_eff2:OUT",
+      "prop2:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN2",
+      "gen2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "b_eff2:OUT",
+      "gen2:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "prop2:OUT",
+      "sum2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "carry1:OUT",
+      "sum2:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "prop2:OUT",
+      "carry_prop2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "carry1:OUT",
+      "carry_prop2:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gen2:OUT",
+      "carry2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "carry_prop2:OUT",
+      "carry2:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "prop2:OUT",
+      "prop_n2:IN",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gen2:OUT",
+      "logic_and2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "op0_n:OUT",
+      "logic_and2:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "prop_n2:OUT",
+      "logic_xor2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN6",
+      "logic_xor2:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "logic_and2:OUT",
+      "logic2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "logic_xor2:OUT",
+      "logic2:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sum2:OUT",
+      "arith_sel2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "op1_n:OUT",
+      "arith_sel2:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "logic2:OUT",
+      "logic_sel2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN7",
+      "logic_sel2:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "arith_sel2:OUT",
+      "result2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "logic_sel2:OUT",
+      "result2:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "carry2:OUT",
+      "carry_or_borrow:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN6",
+      "carry_or_borrow:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "carry_or_borrow:OUT",
+      "flag:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "op1_n:OUT",
+      "flag:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result0:OUT",
+      "r0_n:IN",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result1:OUT",
+      "r1_n:IN",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result2:OUT",
+      "r2_n:IN",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result2:OUT",
+      "neq20:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result0:OUT",
+      "neq20:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "neq20:OUT",
+      "eq20:IN",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result1:OUT",
+      "seg_a:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "eq20:OUT",
+      "seg_a:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result1:OUT",
+      "neq10:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result0:OUT",
+      "neq10:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "neq10:OUT",
+      "eq10:IN",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r2_n:OUT",
+      "seg_b:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "eq10:OUT",
+      "seg_b:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result2:OUT",
+      "c_part:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r1_n:OUT",
+      "c_part:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "c_part:OUT",
+      "seg_c:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result0:OUT",
+      "seg_c:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result1:OUT",
+      "r1_r0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result0:OUT",
+      "r1_r0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result2:OUT",
+      "is_seven:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r1_r0:OUT",
+      "is_seven:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "is_seven:OUT",
+      "not_seven:IN",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "seg_a:OUT",
+      "seg_d:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "not_seven:OUT",
+      "seg_d:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r2_n:OUT",
+      "e_part:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result1:OUT",
+      "e_part:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r0_n:OUT",
+      "seg_e:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "e_part:OUT",
+      "seg_e:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r1_n:OUT",
+      "f0:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r0_n:OUT",
+      "f0:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r1_r0:OUT",
+      "not_r1_r0:IN",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result2:OUT",
+      "f1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "not_r1_r0:OUT",
+      "f1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "f0:OUT",
+      "seg_f:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "f1:OUT",
+      "seg_f:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result2:OUT",
+      "g_part:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "result1:OUT",
+      "g_part:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "g_part:OUT",
+      "seg_g:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "not_seven:OUT",
+      "seg_g:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "seg_a:OUT",
+      "ttout:OUT0",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "seg_b:OUT",
+      "ttout:OUT1",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "seg_c:OUT",
+      "ttout:OUT2",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "seg_d:OUT",
+      "ttout:OUT3",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "seg_e:OUT",
+      "ttout:OUT4",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "seg_f:OUT",
+      "ttout:OUT5",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "seg_g:OUT",
+      "ttout:OUT6",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "flag:OUT",
+      "ttout:OUT7",
+      "green",
+      [
+        "h0"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

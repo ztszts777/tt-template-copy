@@ -1,0 +1,21 @@
+name: wokwi_test
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  functional:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - name: Install Icarus Verilog
+        run: sudo apt-get update -qq && sudo apt-get install -y iverilog
+      - name: Fetch live Wokwi export
+        run: curl --fail --location --retry 3 https://wokwi.com/api/projects/482817911042729985/verilog --output /tmp/wokwi-netlist.v
+      - name: Verify saved and live netlists
+        run: |
+          for source in wokwi/netlist.v /tmp/wokwi-netlist.v; do
+            iverilog -g2012 -s tb_alu -o /tmp/alu_test src/cells.v "$source" test/tb_alu.v
+            vvp /tmp/alu_test
+          done

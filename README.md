@@ -1,39 +1,33 @@
-![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/wokwi_test/badge.svg) ![](../../workflows/fpga/badge.svg)
+[![GDS](../../actions/workflows/gds.yaml/badge.svg)](../../actions/workflows/gds.yaml) [![Docs](../../actions/workflows/docs.yaml/badge.svg)](../../actions/workflows/docs.yaml) [![Wokwi test](../../actions/workflows/wokwi_test.yaml/badge.svg)](../../actions/workflows/wokwi_test.yaml)
 
-# Tiny Tapeout Wokwi Project Template
+# 3-bit ALU Calculator
 
-- [Read the documentation for project](docs/info.md)
+A small combinational calculator for the Tiny Tapeout GF180 shuttle. It extends the workshop's basic logic-gate exercise into a four-operation arithmetic logic unit with a seven-segment display and a carry/borrow indicator.
 
-## What is Tiny Tapeout?
+- [Live Wokwi circuit](https://wokwi.com/projects/482817911042729985)
+- [Datasheet and test instructions](docs/info.md)
+- [Saved circuit snapshot](wokwi/diagram.json)
+- [Exported structural Verilog](wokwi/netlist.v)
 
-Tiny Tapeout is an educational project that aims to make it easier and cheaper than ever to get your digital and analog designs manufactured on a real chip.
+## Interface
 
-To learn more and get started, visit https://tinytapeout.com.
+| Inputs | Function |
+|---|---|
+| `ui_in[2:0]` | Unsigned A (0–7) |
+| `ui_in[5:3]` | Unsigned B (0–7) |
+| `ui_in[7:6]` | M1:M0 operation select: `00` add, `01` subtract, `10` AND, `11` XOR |
+| `uo_out[6:0]` | Active-high segments A–G (A is bit 0) |
+| `uo_out[7]` | Decimal point: addition carry or subtraction borrow |
 
-## Wokwi Projects
+The circuit uses 66 Wokwi gates and reuses the arithmetic path for the bitwise operations. Results wrap modulo eight. The clock, reset, and bidirectional pins are not used.
 
-Edit the [info.yaml](info.yaml) and change the `wokwi_id` to the ID of your Wokwi project. You can find the ID in the URL of your project, it's the big number after `wokwi.com/projects/`.
+## Verification
 
-The GitHub action will automatically fetch the digital netlist from Wokwi and build the ASIC files.
+The testbench exhaustively checks every combination of both operands and the two mode bits, including all eight display patterns and the decimal-point flag. To run against the saved export with Icarus Verilog:
 
-## Enable GitHub actions to build the results page
+```sh
+iverilog -g2012 -s tb_alu -o alu_test src/cells.v wokwi/netlist.v test/tb_alu.v
+vvp alu_test
+```
 
-- [Enabling GitHub Pages](https://tinytapeout.com/faq/#my-github-action-is-failing-on-the-pages-part)
-
-## Resources
-
-- [FAQ](https://tinytapeout.com/faq/)
-- [Digital design lessons](https://tinytapeout.com/digital_design/)
-- [Learn how semiconductors work](https://tinytapeout.com/siliwiz/)
-- [Join the community](https://tinytapeout.com/discord)
-- [Build your design locally](https://www.tinytapeout.com/guides/local-hardening/)
-
-## What next?
-
-- [Submit your design to the next shuttle](https://app.tinytapeout.com/).
-- Edit [this README](README.md) and explain your design, how it works, and how to test it.
-- Share your project on your social network of choice:
-  - LinkedIn [#tinytapeout](https://www.linkedin.com/search/results/content/?keywords=%23tinytapeout) [@TinyTapeout](https://www.linkedin.com/company/100708654/)
-  - Mastodon [#tinytapeout](https://chaos.social/tags/tinytapeout) [@matthewvenn](https://chaos.social/@matthewvenn)
-  - X (formerly Twitter) [#tinytapeout](https://twitter.com/hashtag/tinytapeout) [@tinytapeout](https://twitter.com/tinytapeout)
-  - Bluesky [@tinytapeout.com](https://bsky.app/profile/tinytapeout.com)
+The GitHub Actions functional test also retrieves the live Wokwi netlist and checks it against the same testbench. The GDS flow continues to use the live Wokwi project ID in `info.yaml`; the two files in `wokwi/` are reviewable snapshots of the saved design.
